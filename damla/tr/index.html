@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Günlük Su İhtiyacı Hesaplama ve Su İçme Hatırlatıcı | Damla</title>
+<meta name="description" content="Kilona, hareketine ve yaşına göre günlük su ihtiyacını hesapla; Damla su içmeyi hatırlatsın, her bardağı saysın. Ücretsiz, çevrimdışı, hesapsız.">
+<link rel="canonical" href="https://fahreddinsvndr.github.io/damla/tr/">
+<link rel="alternate" hreflang="en" href="https://fahreddinsvndr.github.io/damla/en/">
+<link rel="alternate" hreflang="tr" href="https://fahreddinsvndr.github.io/damla/tr/">
+<link rel="alternate" hreflang="ar" href="https://fahreddinsvndr.github.io/damla/ar/">
+<link rel="alternate" hreflang="ru" href="https://fahreddinsvndr.github.io/damla/ru/">
+<link rel="alternate" hreflang="es" href="https://fahreddinsvndr.github.io/damla/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://fahreddinsvndr.github.io/damla/pt-br/">
+<link rel="alternate" hreflang="de" href="https://fahreddinsvndr.github.io/damla/de/">
+<link rel="alternate" hreflang="id" href="https://fahreddinsvndr.github.io/damla/id/">
+<link rel="alternate" hreflang="x-default" href="https://fahreddinsvndr.github.io/damla/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Günlük Su İhtiyacı Hesaplama ve Su İçme Hatırlatıcı | Damla">
+<meta property="og:description" content="Kilona, hareketine ve yaşına göre günlük su ihtiyacını hesapla; Damla su içmeyi hatırlatsın, her bardağı saysın. Ücretsiz, çevrimdışı, hesapsız.">
+<meta property="og:url" content="https://fahreddinsvndr.github.io/damla/tr/">
+<meta name="apple-itunes-app" content="app-id=6793118163">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%92%A7%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "Damla", "operatingSystem": "Android, iOS", "applicationCategory": "HealthApplication", "inLanguage": "tr", "description": "Kilona, hareketine ve yaşına göre günlük su ihtiyacını hesapla; Damla su içmeyi hatırlatsın, her bardağı saysın. Ücretsiz, çevrimdışı, hesapsız.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": ["https://apps.apple.com/app/id6793118163", "https://play.google.com/store/apps/details?id=com.fahreddinsevindir.damla"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Günde 8 bardak su herkes için doğru mu?", "acceptedAnswer": {"@type": "Answer", "text": "Kabaca iyi bir ölçüdür (yaklaşık 2 litre), ama iri ya da hareketli biri genellikle daha fazlasına, ufak ve az hareketli biri daha azına ihtiyaç duyar. Kiloya göre hesaplanan hedef sana daha uygundur."}}, {"@type": "Question", "name": "Çay ve kahve sayılır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, günlük sıvı alımına katkı sağlar. Yine de her gün için en iyi seçim sudur; Damla'da her içeceği ayrı kaydedebilirsin."}}, {"@type": "Question", "name": "Su ne zaman içilmeli?", "acceptedAnswer": {"@type": "Answer", "text": "Uyanık olduğun saatlere yay: kalkınca bir bardak, öğünlerde ve aralarında. Yoğun saatlerde unutuyorsan su içme hatırlatıcısı işini kolaylaştırır."}}]}]}
+</script>
+<style>
+:root{--bg:#F4FBFB;--card:#fff;--ink:#0C2A2E;--ink2:#4C6C70;--line:rgba(12,42,46,.12);--teal:#0B7F7F;--btn:#0B7F7F;--chip:#EAF6F7}
+@media (prefers-color-scheme: dark){:root{--bg:#072027;--card:#0E262C;--ink:#E8F6F7;--ink2:#9DBEC2;--line:rgba(255,255,255,.12);--teal:#22D3D3;--btn:#0B7F7F;--chip:rgba(255,255,255,.06)}}
+*{box-sizing:border-box}
+body{margin:0;overflow-wrap:break-word;hyphens:auto;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:2rem;line-height:1.2;margin:.3em 0 .4em}
+h2{font-size:1.3rem;margin:1.8em 0 .5em;color:var(--teal)}
+h3{font-size:1.05rem;margin:1.2em 0 .3em}
+.lead{color:var(--ink2);font-size:1.1rem}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.badge{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--btn);color:#fff;text-decoration:none;font-weight:600}
+.badge.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:16px 0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;align-items:end}
+label,.fld{display:flex;flex-direction:column;gap:4px;font-size:.95rem;color:var(--ink2);min-width:0}
+input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-width:0}
+.row{display:flex;gap:8px}.row input{flex:1}.row select{width:auto}
+.full{grid-column:1/-1}
+button{font:inherit;font-weight:600;color:#fff;background:var(--btn);border:0;border-radius:12px;padding:12px 18px;cursor:pointer}
+#out{margin:14px 0 0;font-size:1.15rem;min-height:1.6em}
+#out strong{font-size:1.6rem;color:var(--teal)}
+.note{font-size:.9rem;color:var(--ink2)}
+ul li,ol li{margin:.35em 0}
+nav.lang{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:.92rem;color:var(--ink2);line-height:1.9}
+nav.lang span{font-weight:600}
+nav.lang a,footer a{color:var(--teal)}
+footer{margin-top:44px;font-size:.9rem;color:var(--ink2)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--teal)}
+@media (max-width:520px){form{grid-template-columns:1fr}h1{font-size:1.65rem}}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><span aria-hidden="true">💧</span> Damla</div>
+<nav class="lang"><a href="../en/" hreflang="en" lang="en">English</a><span aria-current="page" lang="tr">Türkçe</span><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../ru/" hreflang="ru" lang="ru">Русский</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>
+<h1>Günde ne kadar su içmelisin?</h1>
+<p class="lead">Günlük su ihtiyacın kilona, ne kadar hareket ettiğine ve yaşına göre değişir. Aşağıdaki hesaplayıcıyla kendi hedefini bul; Damla gün boyunca su içmeni hatırlatsın ve senin yerine saysın.</p>
+
+<h2>Günlük su ihtiyacı hesaplama</h2>
+<div class="card">
+<form id="calc">
+<div class="fld"><label for="dw">Kilo</label><span class="row"><input id="dw" name="w" type="text" inputmode="decimal" autocomplete="off" required aria-describedby="out"><select name="u" aria-label="Birim"><option value="kg" selected>kg</option><option value="lb">lb</option></select></span></div>
+<label>Yaş (isteğe bağlı)<input name="g" type="number" inputmode="numeric" min="18" max="110"></label>
+<label class="full">Hareket düzeyi<select name="a"><option value="0">Düşük (çoğunlukla oturarak)</option><option value="1" selected>Orta (biraz yürüyüş ya da spor)</option><option value="2">Yüksek (her gün spor ya da bedensel iş)</option></select></label>
+<div class="full"><button type="submit">Hesapla</button></div>
+</form>
+<p id="out" aria-live="polite" data-pre="Günlük hedefin:" data-gl="yaklaşık {n} bardak (250 ml)" data-gl11="yaklaşık {n} bardak (250 ml)" data-bad="20 ile 300 kg (44–660 lb) arasında bir kilo gir." data-oz="" data-l="L" data-ml="ml"></p>
+<p class="note">Sağlıklı yetişkinler için genel bir yol göstericidir, tıbbi tavsiye değildir. Kalp ya da böbrek rahatsızlığın varsa, hamileysen ya da doktorun sıvıyı sınırladıysa onun önerisine uy.</p>
+</div>
+
+<h2>Hedef nasıl hesaplanıyor?</h2>
+<p>Damla kilo başına yaklaşık 33 ml suyu esas alır, hareket düzeyine göre düzeltir (düşükte ×0,9, yüksekte ×1,15), yaşa göre biraz ayarlar, sonucu en yakın 50 ml&#x27;ye yuvarlar ve 1,2–4,5 litre arasında tutar. Uygulama ilk ayarlarda da aynı formülü kullanır; yani uygulamadaki hedefin bu sayfadakiyle aynıdır.</p>
+
+<h2>Daha çok su içmek için ipuçları</h2>
+<ol>
+<li>Güne kahveden önce bir bardak suyla başla.</li>
+<li>Şişeni göreceğin bir yerde tut: masanda ya da çantanda.</li>
+<li>Her öğünde bir bardak su iç.</li>
+<li>Suyu güne yay: akşam bir kerede telafi etmek yerine sık sık küçük yudumlar.</li>
+<li>Çay ve kahve de sıvı ihtiyacına sayılır; tam tabloyu görmek için onları da kaydet.</li>
+</ol>
+
+<h2>Damla nasıl yardımcı olur?</h2>
+<div class="card">
+<ul>
+<li><strong>Gününe uyan hatırlatmalar:</strong> uyanma ve uyku saatini gir, Damla hatırlatmaları uyanık olduğun saatlere yaysın.</li>
+<li><strong>Tek dokunuşla kayıt:</strong> bardak, şişe ya da istediğin miktar; su, çay, kahve ve daha fazlası.</li>
+<li><strong>Sana göre hesaplanan hedef:</strong> kilo, hareket ve yaşına göre; istersen kendi hedefini koy.</li>
+<li>iPhone ve Android'de <strong>ana ekran widget'ı</strong>, günlük ve haftalık geçmiş, seriler.</li>
+<li><strong>Gizliliğe saygılı ve çevrimdışı:</strong> hesap yok, kayıt yok; verilerin telefonunda kalır. İsteğe bağlı Apple Sağlık / Health Connect kaydı.</li>
+<li>Ücretsiz, 78 dilde. İsteğe bağlı Premium reklamları kaldırır.</li>
+</ul>
+</div>
+<div class="badges">
+<a class="badge" href="https://apps.apple.com/app/id6793118163">App Store&#x27;dan indir</a>
+<a class="badge alt" href="https://play.google.com/store/apps/details?id=com.fahreddinsevindir.damla&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding%26utm_campaign%3Dwater_tr">Google Play&#x27;den indir</a>
+</div>
+
+<h2>Sık sorulan sorular</h2>
+<h3>Günde 8 bardak su herkes için doğru mu?</h3>
+<p>Kabaca iyi bir ölçüdür (yaklaşık 2 litre), ama iri ya da hareketli biri genellikle daha fazlasına, ufak ve az hareketli biri daha azına ihtiyaç duyar. Kiloya göre hesaplanan hedef sana daha uygundur.</p>
+<h3>Çay ve kahve sayılır mı?</h3>
+<p>Evet, günlük sıvı alımına katkı sağlar. Yine de her gün için en iyi seçim sudur; Damla&#x27;da her içeceği ayrı kaydedebilirsin.</p>
+<h3>Su ne zaman içilmeli?</h3>
+<p>Uyanık olduğun saatlere yay: kalkınca bir bardak, öğünlerde ve aralarında. Yoğun saatlerde unutuyorsan su içme hatırlatıcısı işini kolaylaştırır.</p>
+
+<div class="badges">
+<a class="badge" href="https://apps.apple.com/app/id6793118163">App Store&#x27;dan indir</a>
+<a class="badge alt" href="https://play.google.com/store/apps/details?id=com.fahreddinsevindir.damla&amp;referrer=utm_source%3Dweb%26utm_medium%3Dlanding%26utm_campaign%3Dwater_tr">Google Play&#x27;den indir</a>
+</div>
+<footer><a href="../">Gizlilik politikası</a></footer>
+</main>
+<script>
+(function(){var f=document.getElementById('calc'),o=document.getElementById('out'),L=document.documentElement.lang;
+function nf(n,d){try{return new Intl.NumberFormat(L,{maximumFractionDigits:d}).format(n)}catch(e){return String(n)}}
+f.addEventListener('submit',function(e){e.preventDefault();
+var w=parseFloat(String(f.w.value).trim().replace(',','.'));if(f.u.value==='lb')w=w*0.45359237;
+if(!(w>=20&&w<=300)){o.textContent=o.getAttribute('data-bad');f.w.focus();return}
+var ml=w*33*[0.9,1,1.15][+f.a.value];var age=parseInt(f.g.value,10);
+if(age>0){if(age>55)ml*=0.95;else if(age<25)ml*=1.03}
+ml=Math.min(4500,Math.max(1200,Math.round(ml/50)*50));
+var A=function(k){return o.getAttribute('data-'+k)};
+var t=A('pre')+' <strong><bdi>'+nf(ml/1000,2)+' '+A('l')+'</bdi></strong> (<bdi>'+nf(ml,0)+' '+A('ml')+'</bdi>)<br><bdi>'+(Math.round(ml/250)>=11?A('gl11'):A('gl')).replace('{n}',nf(Math.round(ml/250),0))+'</bdi>';
+if(A('oz'))t+=' · <bdi>'+nf(ml/29.5735,0)+' fl oz</bdi>';o.innerHTML=t;});})();
+</script>
+</body>
+</html>

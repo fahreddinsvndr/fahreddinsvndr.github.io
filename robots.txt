@@ -6,3 +6,4 @@ Sitemap: https://fahreddinsvndr.github.io/doqora/sitemap.xml
 Sitemap: https://fahreddinsvndr.github.io/flipvox/sitemap.xml
 Sitemap: https://fahreddinsvndr.github.io/liftset/sitemap.xml
 Sitemap: https://fahreddinsvndr.github.io/unscroll/sitemap.xml
+Sitemap: https://fahreddinsvndr.github.io/damla/sitemap.xml
